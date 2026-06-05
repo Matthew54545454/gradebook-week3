@@ -1,10 +1,7 @@
-# gradebook v1.1 — 2주차 실습 시작
-SUBJECTS = ["국어", "영어", "수학", "과학탐구"]
-
-
 # grades.py
+# gradebook v1.1 — 2주차 실습 완료본
 
-SUBJECTS = ["국어", "영어", "수학", "과탐"]
+SUBJECTS = ["국어", "영어", "수학", "과학탐구"]
 
 
 def get_scores():
@@ -25,6 +22,7 @@ def get_scores():
                 print("  → 숫자를 입력하세요.")
 
     return scores
+
 
 def calculate_average(scores):
     """점수 딕셔너리를 받아 평균을 반환한다."""
@@ -51,6 +49,7 @@ def find_highest_lowest(scores):
     lowest  = min(SUBJECTS, key=lambda s: scores[s])
     return highest, lowest
 
+
 if __name__ == "__main__":
     scores = get_scores()
     average = calculate_average(scores)
@@ -59,7 +58,3 @@ if __name__ == "__main__":
     highest, lowest = find_highest_lowest(scores)
     print(f"\n최고점: {highest} ({scores[highest]:.1f}점)")
     print(f"최저점: {lowest} ({scores[lowest]:.1f}점)")
-
-# gradebook v1.0 — 1주차 실습 완료
-SUBJECTS = ["국어", "영어", "수학", "과학탐구"]
-
